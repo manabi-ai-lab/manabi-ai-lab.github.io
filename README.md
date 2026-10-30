@@ -20,6 +20,7 @@ favicon.svg       ファビコン
 sitemap.xml       検索エンジン用。ページを増やしたらここにも1行足す
 robots.txt        sitemap.xml の場所を知らせるだけ
 .nojekyll         GitHub Pages の Jekyll ビルドを止める
+docs/             AI・複数チャット間の引き継ぎ用（AI_HANDOFF / DECISION_LOG）
 ```
 
 フレームワークは意図的に入れていない。1ページ足せば即公開できる軽さを優先する。
@@ -31,6 +32,13 @@ robots.txt        sitemap.xml の場所を知らせるだけ
 - 制作で新しく詰まったことがあれば … `educators/` に `.memo` を1つ
 - **新しいページを作る前に、既存ページに足せないか考える**
 - 新しいページを作ったら … `sitemap.xml` に1行、各ページのフッターに1リンク足す
+
+## 作業を始める前に
+
+複数のAI・複数のチャットで触るリポジトリなので、先に以下を読むこと。
+
+1. [`docs/AI_HANDOFF.md`](docs/AI_HANDOFF.md) … 現在地点・未完了・ブランチの扱い
+2. [`docs/DECISION_LOG.md`](docs/DECISION_LOG.md) … 変更してはいけない判断とその理由
 
 ## 公開前に必ず
 
