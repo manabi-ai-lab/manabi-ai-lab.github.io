@@ -1,8 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://manabi-ai-lab.github.io/</loc></url>
-  <url><loc>https://manabi-ai-lab.github.io/kids/</loc></url>
-  <url><loc>https://manabi-ai-lab.github.io/educators/</loc></url>
-  <url><loc>https://manabi-ai-lab.github.io/projects/</loc></url>
   <url><loc>https://manabi-ai-lab.github.io/about/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/bgm/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/books/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/classroom/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/comments/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/educators/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/history/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/kids/iemitsu/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/kids/ieyasu/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/kids/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/kids/masamune/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/knowledge/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/lessons/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/projects/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/psychology/</loc></url>
+  <url><loc>https://manabi-ai-lab.github.io/workshops/</loc></url>
 </urlset>
