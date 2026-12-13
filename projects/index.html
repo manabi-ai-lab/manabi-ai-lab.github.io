@@ -1,230 +1,300 @@
-<!DOCTYPE html>
+<!doctype html>
+
 <html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>制作実績｜MANABI LAB</title>
-<meta name="description" content="学習MVを企画から公開まで一人で作る工程の記録。何に困り、どう考え、どこを直したか。">
-<link rel="canonical" href="https://manabi-ai-lab.github.io/projects/">
-<meta property="og:title" content="制作実績｜MANABI LAB">
-<meta property="og:description" content="学習MVを企画から公開まで一人で作る工程の記録。何に困り、どう考え、どこを直したか。">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://manabi-ai-lab.github.io/projects/">
-<meta property="og:site_name" content="MANABI LAB">
-<meta property="og:locale" content="ja_JP">
-<meta property="og:image" content="https://manabi-ai-lab.github.io/assets/ogp.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css">
-</head>
-<body>
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
 
-<header class="hero small">
-  <div class="wrap">
-    <p class="kicker"><a href="../">MANABI LAB</a> / 制作実績</p>
-    <h1>制作実績</h1>
-    <p class="lead">
-      完成品だけでなく、そこに至るまでを残しています。<br>
-      何に困り、どう考え、どこを直したか。
-    </p>
-  </div>
-</header>
-
-<main class="wrap">
-
-<section id="case">
-  <h2>ケース：学習MVを1本作る</h2>
-  <p class="note">
-    『KOFUNビート★時代ジャンプ』『和を以て 〜聖徳太子〜』の2本で確立した工程です。
-    企画から公開まで一人で行い、所要はおよそ1日。
-  </p>
-
-  <ol class="steps">
-    <li>
-      <h3>1. 曲をつくる</h3>
-      <p>
-        覚えたい年号・語呂・キーワードを先に決め、それが歌詞に必ず入る形で作曲します。
-        <strong>タイトルに語呂が入っている曲は強い。</strong>
-        「鳴くようぐいす平安京」のような語は、テスト前の子どもが実際に検索する言葉だからです。
-      </p>
-    </li>
-    <li>
-      <h3>2. 拍を測る</h3>
-      <p>
-        映像を曲に同期させるため、テンポと小節の頭を割り出します。
-        既製の自動検出は静かな区間でずれるため、独自に周期と位相を探索する方式に置き換えました。
-        <strong>ここが1%ずれると、終盤で誰の目にも分かる</strong>ほど映像が遅れます。
-      </p>
-    </li>
-    <li>
-      <h3>3. 歌詞を時刻に貼る</h3>
-      <p>
-        1行ずつ開始・終了の秒を与えます。2行を1組にして、
-        歌っている行を明るく・もう片方を半透明にするカラオケ方式にすると、
-        <strong>歌詞が読める時間が伸びて学習用途に効きます。</strong>
-        歌のない間奏は、語呂の総復習を出す一番おいしい場所になります。
-      </p>
-    </li>
-    <li>
-      <h3>4. 絵を用意する</h3>
-      <p>
-        場面ごとに画像を生成します。案内役のキャラクターは
-        参照シートを毎回添付して、シリーズを通して同じ顔に保ちます。
-        <strong>素材の解像度は先に全部測る。</strong>これが「どこまで寄れるか」を決めるからです。
-      </p>
-    </li>
-    <li>
-      <h3>5. 人物を動かす</h3>
-      <p>
-        静止画のままだと紙芝居になるので、画像から動画を生成します。
-        ここで新しい問題が出ました——被写体が画面内で移動するため、
-        元画像で決めた構図の基準が使えません。
-        <strong>動きの量を数値で測り、動きが大きいカットほど寄りを浅くする</strong>規則にして解決しました。
-      </p>
-    </li>
-    <li>
-      <h3>6. カットを割る</h3>
-      <p>
-        1〜2小節（1.5〜3秒）を基調に割ります。素材12枚から70カット組めます。
-        レンダリング前に全カットの構図を1枚に並べて確認します。
-        <strong>この確認を飛ばすと、20分のレンダリング後に頭が切れているカットを見つけることになります。</strong>
-      </p>
-    </li>
-    <li>
-      <h3>7. 公開する</h3>
-      <p>
-        本編（横）と、語呂だけを25秒に詰めたショート（縦）の2本立て。
-        ショートには本編を関連動画として設定します——
-        <strong>ショートから本編への導線はこれ一本</strong>で、説明欄のURLはほぼ踏まれません。
-      </p>
-    </li>
-  </ol>
-</section>
-
-<section id="tools">
-  <h2>やっていること・任せていること</h2>
-  <div class="grid two">
-    <article class="card">
-      <h3>AIに任せている</h3>
-      <p>作曲、場面画像の生成、静止画から動画への変換、下書きの文章、繰り返しの処理。</p>
-    </article>
-    <article class="card">
-      <h3>人が持っている</h3>
-      <p>歌詞と年号の正確さ、史実の扱い、拍の同期、構図の確認、公開範囲の判断。</p>
-    </article>
-  </div>
-  <p class="body">
-    工程のほとんどにAIが入っていますが、<strong>境界を決めることそのものが仕事</strong>になっています。
-    どこを任せて、どこを持つか。その判断の記録が
-    <a href="../educators/">実践ノート</a>です。
-  </p>
-</section>
-
-<section id="output">
-  <h2>成果物</h2>
-<p class="note">公開順。第1作から第10作まで公開しています。</p>
-  <div class="grid">
-    <article class="card">
-      <p class="era">第1作｜飛鳥時代</p>
-      <h3>和を以て 〜聖徳太子〜</h3>
-      <p>本編1分58秒／66カット。ショート25秒。年号5つを語呂で。</p>
-      <p class="links"><a href="https://youtu.be/dq723d6qgK0">本編</a><a href="https://youtube.com/shorts/GEMVrKZs8wQ">ショート</a></p>
-    </article>
-    <article class="card">
-      <p class="era">第2作｜飛鳥時代</p>
-      <h3>蹴鞠の絆</h3>
-      <p>大化の改新。161秒／72カット。</p>
-      <p class="links"><a href="https://youtu.be/yVTZIF93qwA">本編</a></p>
-    </article>
-    <article class="card">
-      <p class="era">第3作｜奈良時代</p>
-      <h3>奈良の光 聖武天皇</h3>
-      <p>大仏・国分寺。</p>
-      <p class="links"><a href="https://youtu.be/xcXFr1Vdppg">本編</a></p>
-    </article>
-    <article class="card">
-      <p class="era">第4作｜奈良時代</p>
-      <h3>ぎょうき ぼさつびーと</h3>
-      <p>行基。本編とショート。</p>
-      <p class="links"><a href="https://youtu.be/ri79-7JfMqA">本編</a><a href="https://youtube.com/shorts/RIVQBDVuFws">ショート</a></p>
-    </article>
-    <article class="card">
-      <p class="era">第5作｜古墳時代</p>
-      <h3>KOFUNビート★時代ジャンプ</h3>
-      <p>本編／ショート。倭の五王を歌の順番ごと覚える構成。</p>
-      <p class="links"><a href="https://youtu.be/Y1OiQgLJ-XU">本編</a><a href="https://youtube.com/shorts/k9zKzA2j8Bk">ショート</a></p>
-    </article>
-    <article class="card">
-      <p class="era">第6作｜奈良時代</p>
-      <h3>6度目の奇跡</h3>
-      <p>鑑真・唐招提寺。</p>
-      <p class="links"><a href="https://youtu.be/FgfTf0Vu15c">本編</a></p>
-    </article>
-    <article class="card">
-      <p class="era">第7作｜奈良時代</p>
-      <h3>ヘブン・フロー</h3>
-      <p>道鏡・宇佐八幡宮神託事件。横版2分55秒＋縦版ショート。</p>
-      <p class="links"><a href="https://youtu.be/sAEcKpyAn84">本編</a></p>
-    </article>
-    <article class="card">
-      <p class="era">第8作｜平安時代</p>
-      <h3>鳴くようぐいす平安京</h3>
-      <p>桓武天皇・平安京遷都。横版2分13秒＋縦版ショート。</p>
-      <p class="links"><a href="https://youtu.be/DfW5Z7y2nx4">本編</a></p>
-    </article>
-    <article class="card">
-      <p class="era">第9作｜平安時代</p>
-      <h3>望月観測</h3>
-      <p>藤原道長・摂関政治。シリーズ最長の3分41秒。</p>
-      <p class="links"><a href="https://youtu.be/jz0K4cQMWP0">本編</a></p>
-    </article>
-    <article class="card">
-      <p class="era">第10作｜平安時代</p>
-      <h3>私の一番いとをかしところ</h3>
-      <p>平安の女流文学。案内役たちが4人の作者を演じる初めての構成。</p>
-      <p class="links"><a href="https://youtu.be/HOMS_a6RuEA">本編</a></p>
-    </article>
-</div>
-</section>
-
-<section id="ouen-project">
-  <h2>応援プロジェクト</h2>
-  <p class="note">
-    学習MVとは目的を分けた、AI・音楽・映像による応援表現の制作例です。
-  </p>
-  <div class="grid">
-    <article class="card">
-      <p class="era">応援 × AI × 音楽 × 映像</p>
-      <h3>みんなの太陽｜三橋莉子（みりぃ）非公式応援MV</h3>
-      <p>
-        三橋莉子（みりぃ）さんを応援するファン制作の非公式MV。
-        完成作品はYouTubeで公開し、非公式ファンサイトとも相互につないでいます。
-      </p>
-      <p class="links">
-        <a href="https://youtu.be/8Npuc_epHUU">YouTubeで見る</a>
-        <a href="https://mily-fan-site.vercel.app/">みりぃファンサイト</a>
-      </p>
-    </article>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <nav class="fnav">
-      <a href="../">トップ</a>
-      <a href="../kids/">まなびソング</a>
-      <a href="../educators/">実践ノート</a>
-      <a href="../projects/">制作実績</a>
-      <a href="../about/">このサイトについて</a>
-    </nav>
-    <p class="copy">MANABI LAB — 教育 × AI</p>
-  </div>
-</footer>
-
-</body>
+    <link href="../favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../apple-touch-icon.png" rel="apple-touch-icon" />
+    <link href="../style.css" rel="stylesheet" />
+    <title>制作実績｜MANABI LAB</title>
+    <link href="https://manabi-ai-lab.github.io/projects/" rel="canonical" />
+    <meta
+      content="学習MVを企画から公開まで一人で作る工程の記録。何に困り、どう考え、どこを直したか。"
+      name="description"
+    />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="website" property="og:type" />
+    <meta content="MANABI LAB" property="og:site_name" />
+    <meta content="制作実績｜MANABI LAB" property="og:title" />
+    <meta
+      content="学習MVを企画から公開まで一人で作る工程の記録。何に困り、どう考え、どこを直したか。"
+      property="og:description"
+    />
+    <meta content="https://manabi-ai-lab.github.io/projects/" property="og:url" />
+    <meta content="ja_JP" property="og:locale" />
+    <meta content="https://manabi-ai-lab.github.io/assets/ogp.png" property="og:image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "url": "https://manabi-ai-lab.github.io/projects/",
+            "name": "制作実績｜MANABI LAB",
+            "description": "学習MVを企画から公開まで一人で作る工程の記録。何に困り、どう考え、どこを直したか。",
+            "inLanguage": "ja",
+            "isPartOf": { "@id": "https://manabi-ai-lab.github.io/#website" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "MANABI LAB",
+                "item": "https://manabi-ai-lab.github.io/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "制作実績",
+                "item": "https://manabi-ai-lab.github.io/projects/"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <header class="hero small">
+      <div class="wrap">
+        <p class="kicker">
+          <a href="../">MANABI LAB</a>
+          / 制作実績
+        </p>
+        <h1>制作実績</h1>
+        <p class="lead">
+          完成品だけでなく、そこに至るまでを残しています。
+          <br />
+          何に困り、どう考え、どこを直したか。
+        </p>
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="case">
+        <h2>ケース：学習MVを1本作る</h2>
+        <p class="note">
+          『KOFUNビート★時代ジャンプ』『和を以て 〜聖徳太子〜』の2本で確立した工程です。
+          企画から公開まで一人で行い、所要はおよそ1日。
+        </p>
+        <ol class="steps">
+          <li>
+            <h3>1. 曲をつくる</h3>
+            <p>
+              覚えたい年号・語呂・キーワードを先に決め、それが歌詞に必ず入る形で作曲します。
+              <strong>タイトルに語呂が入っている曲は強い。</strong>
+              「鳴くようぐいす平安京」のような語は、テスト前の子どもが実際に検索する言葉だからです。
+            </p>
+          </li>
+          <li>
+            <h3>2. 拍を測る</h3>
+            <p>
+              映像を曲に同期させるため、テンポと小節の頭を割り出します。
+              既製の自動検出は静かな区間でずれるため、独自に周期と位相を探索する方式に置き換えました。
+              <strong>ここが1%ずれると、終盤で誰の目にも分かる</strong>
+              ほど映像が遅れます。
+            </p>
+          </li>
+          <li>
+            <h3>3. 歌詞を時刻に貼る</h3>
+            <p>
+              1行ずつ開始・終了の秒を与えます。2行を1組にして、
+              歌っている行を明るく・もう片方を半透明にするカラオケ方式にすると、
+              <strong>歌詞が読める時間が伸びて学習用途に効きます。</strong>
+              歌のない間奏は、語呂の総復習を出す一番おいしい場所になります。
+            </p>
+          </li>
+          <li>
+            <h3>4. 絵を用意する</h3>
+            <p>
+              場面ごとに画像を生成します。案内役のキャラクターは
+              参照シートを毎回添付して、シリーズを通して同じ顔に保ちます。
+              <strong>素材の解像度は先に全部測る。</strong>
+              これが「どこまで寄れるか」を決めるからです。
+            </p>
+          </li>
+          <li>
+            <h3>5. 人物を動かす</h3>
+            <p>
+              静止画のままだと紙芝居になるので、画像から動画を生成します。
+              ここで新しい問題が出ました——被写体が画面内で移動するため、
+              元画像で決めた構図の基準が使えません。
+              <strong>動きの量を数値で測り、動きが大きいカットほど寄りを浅くする</strong>
+              規則にして解決しました。
+            </p>
+          </li>
+          <li>
+            <h3>6. カットを割る</h3>
+            <p>
+              1〜2小節（1.5〜3秒）を基調に割ります。素材12枚から70カット組めます。
+              レンダリング前に全カットの構図を1枚に並べて確認します。
+              <strong>
+                この確認を飛ばすと、20分のレンダリング後に頭が切れているカットを見つけることになります。
+              </strong>
+            </p>
+          </li>
+          <li>
+            <h3>7. 公開する</h3>
+            <p>
+              本編（横）と、語呂だけを25秒に詰めたショート（縦）の2本立て。
+              ショートには本編を関連動画として設定します——
+              <strong>ショートから本編への導線はこれ一本</strong>
+              で、説明欄のURLはほぼ踏まれません。
+            </p>
+          </li>
+        </ol>
+      </section>
+      <section id="tools">
+        <h2>やっていること・任せていること</h2>
+        <div class="grid two">
+          <article class="card">
+            <h3>AIに任せている</h3>
+            <p>作曲、場面画像の生成、静止画から動画への変換、下書きの文章、繰り返しの処理。</p>
+          </article>
+          <article class="card">
+            <h3>人が持っている</h3>
+            <p>歌詞と年号の正確さ、史実の扱い、拍の同期、構図の確認、公開範囲の判断。</p>
+          </article>
+        </div>
+        <p class="body">
+          工程のほとんどにAIが入っていますが、
+          <strong>境界を決めることそのものが仕事</strong>
+          になっています。 どこを任せて、どこを持つか。その判断の記録が
+          <a href="../educators/">実践ノート</a>
+          です。
+        </p>
+      </section>
+      <section id="output">
+        <h2>成果物</h2>
+        <p class="links"><a href="../kids/?type=video#library">歴史MVを探す</a></p>
+        <div class="grid">
+          <article class="card">
+            <p class="era">第31作</p>
+            <h3>徳川家光</h3>
+            <p>生まれながらの将軍 〜家光、江戸のカタチ〜</p>
+            <p class="links"><a href="../kids/iemitsu/">年表とクイズへ</a></p>
+          </article>
+          <article class="card">
+            <p class="era">第30作</p>
+            <h3>伊達政宗</h3>
+            <p>独眼竜政宗 〜北の夢〜</p>
+            <p class="links"><a href="../kids/masamune/">年表とクイズへ</a></p>
+          </article>
+          <article class="card">
+            <p class="era">第29作</p>
+            <h3>徳川家康</h3>
+            <p>どうする家康 〜竹千代から太平の世へ〜</p>
+            <p class="links"><a href="../kids/ieyasu/">絵で読む・クイズに挑戦する</a></p>
+          </article>
+        </div>
+        <h2>はじめの10作品</h2>
+        <p class="note">第1作から第10作までを公開順に紹介します。</p>
+        <div class="grid">
+          <article class="card">
+            <p class="era">第1作｜飛鳥時代</p>
+            <h3>和を以て 〜聖徳太子〜</h3>
+            <p>本編1分58秒／66カット。ショート25秒。年号5つを語呂で。</p>
+            <p class="links">
+              <a href="https://youtu.be/dq723d6qgK0">本編</a>
+              <a href="https://youtube.com/shorts/GEMVrKZs8wQ">ショート</a>
+            </p>
+          </article>
+          <article class="card">
+            <p class="era">第2作｜飛鳥時代</p>
+            <h3>蹴鞠の絆</h3>
+            <p>大化の改新。161秒／72カット。</p>
+            <p class="links"><a href="https://youtu.be/yVTZIF93qwA">本編</a></p>
+          </article>
+          <article class="card">
+            <p class="era">第3作｜奈良時代</p>
+            <h3>奈良の光 聖武天皇</h3>
+            <p>大仏・国分寺。</p>
+            <p class="links"><a href="https://youtu.be/xcXFr1Vdppg">本編</a></p>
+          </article>
+          <article class="card">
+            <p class="era">第4作｜奈良時代</p>
+            <h3>ぎょうき ぼさつびーと</h3>
+            <p>行基。本編とショート。</p>
+            <p class="links">
+              <a href="https://youtu.be/ri79-7JfMqA">本編</a>
+              <a href="https://youtube.com/shorts/RIVQBDVuFws">ショート</a>
+            </p>
+          </article>
+          <article class="card">
+            <p class="era">第5作｜古墳時代</p>
+            <h3>KOFUNビート★時代ジャンプ</h3>
+            <p>本編／ショート。倭の五王を歌の順番ごと覚える構成。</p>
+            <p class="links">
+              <a href="https://youtu.be/Y1OiQgLJ-XU">本編</a>
+              <a href="https://youtube.com/shorts/k9zKzA2j8Bk">ショート</a>
+            </p>
+          </article>
+          <article class="card">
+            <p class="era">第6作｜奈良時代</p>
+            <h3>6度目の奇跡</h3>
+            <p>鑑真・唐招提寺。</p>
+            <p class="links"><a href="https://youtu.be/FgfTf0Vu15c">本編</a></p>
+          </article>
+          <article class="card">
+            <p class="era">第7作｜奈良時代</p>
+            <h3>ヘブン・フロー</h3>
+            <p>道鏡・宇佐八幡宮神託事件。横版2分55秒＋縦版ショート。</p>
+            <p class="links"><a href="https://youtu.be/sAEcKpyAn84">本編</a></p>
+          </article>
+          <article class="card">
+            <p class="era">第8作｜平安時代</p>
+            <h3>鳴くようぐいす平安京</h3>
+            <p>桓武天皇・平安京遷都。横版2分13秒＋縦版ショート。</p>
+            <p class="links"><a href="https://youtu.be/DfW5Z7y2nx4">本編</a></p>
+          </article>
+          <article class="card">
+            <p class="era">第9作｜平安時代</p>
+            <h3>望月観測</h3>
+            <p>藤原道長・摂関政治。シリーズ最長の3分41秒。</p>
+            <p class="links"><a href="https://youtu.be/jz0K4cQMWP0">本編</a></p>
+          </article>
+          <article class="card">
+            <p class="era">第10作｜平安時代</p>
+            <h3>私の一番いとをかしところ</h3>
+            <p>平安の女流文学。案内役たちが4人の作者を演じる初めての構成。</p>
+            <p class="links"><a href="https://youtu.be/HOMS_a6RuEA">本編</a></p>
+          </article>
+        </div>
+      </section>
+      <section id="ouen-project">
+        <h2>応援プロジェクト</h2>
+        <p class="note">学習MVとは目的を分けた、AI・音楽・映像による応援表現の制作例です。</p>
+        <div class="grid">
+          <article class="card">
+            <p class="era">応援 × AI × 音楽 × 映像</p>
+            <h3>みんなの太陽｜三橋莉子（みりぃ）非公式応援MV</h3>
+            <p>
+              三橋莉子（みりぃ）さんを応援するファン制作の非公式MV。
+              完成作品はYouTubeで公開し、非公式ファンサイトとも相互につないでいます。
+            </p>
+            <p class="links">
+              <a href="https://youtu.be/8Npuc_epHUU">YouTubeで見る</a>
+              <a href="https://mily-fan-site.vercel.app/">みりぃファンサイト</a>
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <nav class="fnav">
+          <a href="../#topics">テーマ一覧</a>
+          <a href="../">トップ</a>
+          <a href="../kids/">まなびソング</a>
+          <a href="../educators/">実践ノート</a>
+          <a href="../projects/">制作実績</a>
+          <a href="../about/">このサイトについて</a>
+        </nav>
+        <p class="copy">MANABI LAB — 教育 × AI</p>
+      </div>
+    </footer>
+  </body>
 </html>
